@@ -1,0 +1,67 @@
+export const DEFAULT_LANG = "ar";
+
+export const LANGUAGES = [
+  { code: "ar", label: "العربية", dir: "rtl" },
+  { code: "en", label: "English", dir: "ltr" },
+];
+
+export const TRANSLATIONS = {
+  ar: {
+    title: "محاكاة العالم 3D",
+    job: "المهنة",
+    cash: "الرصيد",
+    level: "المستوى",
+    zone: "المنطقة",
+    zones: {
+      city: "المدينة",
+      village: "القرية",
+      desert: "الصحراء",
+    },
+    jobs: {
+      farmer: "مزارع",
+      supermarket: "سوبر ماركت",
+      realestate: "عقارات",
+    },
+    actions: {
+      setJobPrefix: "مهنة: ",
+      buildTower: "بناء عمارة (-2,500)",
+      collectIncome: "تحصيل دخل (+1,200)",
+    },
+    toast: {
+      jobChanged: "تم اختيار المهنة: {job}",
+      incomeCollected: "تم تحصيل +1,200 من مشروعك",
+      noCash: "الرصيد غير كافٍ لبناء عمارة",
+      towerBuilt: "تم بناء عمارة جديدة على الخريطة!",
+      zoneChanged: "انتقلت إلى {zone}",
+    },
+  },
+  en: {
+    title: "World Sim 3D",
+    job: "Profession",
+    cash: "Balance",
+    level: "Level",
+    zone: "Zone",
+    zones: {
+      city: "City",
+      village: "Village",
+      desert: "Desert",
+    },
+    jobs: {
+      farmer: "Farmer",
+      supermarket: "Supermarket",
+      realestate: "Real Estate",
+    },
+    actions: {
+      setJobPrefix: "Job: ",
+      buildTower: "Build Tower (-2,500)",
+      collectIncome: "Collect Income (+1,200)",
+    },
+    toast: {
+      jobChanged: "Profession selected: {job}",
+      incomeCollected: "Collected +1,200 from your project",
+      noCash: "Not enough balance to build a tower",
+      towerBuilt: "A new tower was built on the map!",
+      zoneChanged: "Traveled to {zone}",
+    },
+  },
+};
